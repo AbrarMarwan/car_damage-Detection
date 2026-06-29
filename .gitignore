@@ -1,0 +1,5 @@
+accident_dataset/
+new_damage_dataset/
+real_test_images/
+uploads/
+*.pt
